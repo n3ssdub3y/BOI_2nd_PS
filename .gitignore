@@ -1,0 +1,37 @@
+# Data files
+*.csv
+DataSet.csv
+*.xlsx
+*.pkl
+*.json
+
+# Output artifacts
+outputs/
+__pycache__/
+*.pyc
+*.pyo
+
+# Model files
+*.joblib
+*.pkl
+*.h5
+*.model
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
